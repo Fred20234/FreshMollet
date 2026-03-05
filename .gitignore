@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/FreshMollet/Library
+/FreshMollet/Logs
+/FreshMollet/Temp
+/FreshMollet/obj/Debug
+/FreshMollet/.vs/FreshMollet
+/FreshMollet/Assembly-CSharp-Editor.csproj
+/FreshMollet/Assembly-CSharp.csproj
+/FreshMollet/FreshMollet.sln
+/FreshMollet/.vsconfig
+/FreshMollet/UserSettings
